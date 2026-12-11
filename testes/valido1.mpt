@@ -1,0 +1,9 @@
+# Exemplo 1: expressões e se
+inteiro x;
+inteiro y;
+x = 10;
+y = x * 2 + 5;    # 25: * antes de +
+escreva(y);
+se (y > 20) {
+    escreva(y - 20);
+}

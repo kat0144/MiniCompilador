@@ -1,4 +1,3 @@
-/* lexer.h - interface do analisador lexico (combinar com quem faz o lexico) */
 #ifndef LEXER_H
 #define LEXER_H
 
@@ -20,11 +19,11 @@ typedef struct {
     int linha;
 } Token;
 
-/* Le o texto limpo e devolve um vetor de tokens terminado por T_EOF.
-   Em erro lexico, imprime a mensagem e encerra com exit(1). */
+/* Devolve um vetor de tokens terminado por T_EOF. Em erro lexico, imprime e encerra. */
 Token *analisar_lexico(const char *texto, int *quantidade);
 
-/* Nome do token para a tabela (ex.: "T_ID"). */
 const char *nome_token(TipoToken tipo);
+
+void imprimir_tokens(const Token *lista, int quantidade);
 
 #endif

@@ -1,0 +1,6 @@
+﻿=== PRE-PROCESSAMENTO ===
+  1 | inteiro x;
+  2 | x = 99999999999;
+
+=== TOKENS ===
+Erro lexico (linha 2): numero '99999999999' excede o limite de 2147483647

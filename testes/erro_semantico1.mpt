@@ -1,0 +1,4 @@
+inteiro x;
+x = 1;
+y = x + 2;    # sintaxe correta, mas y nunca foi declarada
+escreva(y);

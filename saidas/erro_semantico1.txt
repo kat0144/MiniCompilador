@@ -1,0 +1,31 @@
+﻿=== PRE-PROCESSAMENTO ===
+  1 | inteiro x;
+  2 | x = 1;
+  3 | y = x + 2;
+  4 | escreva(y);
+
+=== TOKENS ===
+Linha | Lexema        | Token
+------+---------------+-----------
+1     | inteiro       | T_INTEIRO
+1     | x             | T_ID
+1     | ;             | T_PVIRG
+2     | x             | T_ID
+2     | =             | T_ATRIB
+2     | 1             | T_NUM
+2     | ;             | T_PVIRG
+3     | y             | T_ID
+3     | =             | T_ATRIB
+3     | x             | T_ID
+3     | +             | T_MAIS
+3     | 2             | T_NUM
+3     | ;             | T_PVIRG
+4     | escreva       | T_ESCREVA
+4     | (             | T_APAR
+4     | y             | T_ID
+4     | )             | T_FPAR
+4     | ;             | T_PVIRG
+4     | (fim)         | T_EOF
+
+=== ANALISE SINTATICA E SEMANTICA ===
+Erro semantico (linha 3): variavel 'y' nao declarada

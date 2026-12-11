@@ -1,0 +1,26 @@
+﻿=== PRE-PROCESSAMENTO ===
+  1 | inteiro x;
+  2 | se (x > 1 { escreva(x); }
+
+=== TOKENS ===
+Linha | Lexema        | Token
+------+---------------+-----------
+1     | inteiro       | T_INTEIRO
+1     | x             | T_ID
+1     | ;             | T_PVIRG
+2     | se            | T_SE
+2     | (             | T_APAR
+2     | x             | T_ID
+2     | >             | T_MAIOR
+2     | 1             | T_NUM
+2     | {             | T_ACHAVE
+2     | escreva       | T_ESCREVA
+2     | (             | T_APAR
+2     | x             | T_ID
+2     | )             | T_FPAR
+2     | ;             | T_PVIRG
+2     | }             | T_FCHAVE
+2     | (fim)         | T_EOF
+
+=== ANALISE SINTATICA E SEMANTICA ===
+Erro sintatico (linha 2): esperado ')', encontrado '{'

@@ -1,0 +1,12 @@
+# Exemplo 3: soma dos pares de 1 a 10
+inteiro i;
+inteiro soma;
+i = 1;
+soma = 0;
+enquanto (i < 11) {
+    se (i / 2 * 2 == i) {    # verdadeiro quando i é par
+        soma = soma + i;
+    }
+    i = i + 1;
+}
+escreva(soma);

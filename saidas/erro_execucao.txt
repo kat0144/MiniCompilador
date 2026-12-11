@@ -1,0 +1,23 @@
+﻿=== PRE-PROCESSAMENTO ===
+  1 | inteiro x;
+  2 | x = 10 / 0;
+
+=== TOKENS ===
+Linha | Lexema        | Token
+------+---------------+-----------
+1     | inteiro       | T_INTEIRO
+1     | x             | T_ID
+1     | ;             | T_PVIRG
+2     | x             | T_ID
+2     | =             | T_ATRIB
+2     | 10            | T_NUM
+2     | /             | T_DIV
+2     | 0             | T_NUM
+2     | ;             | T_PVIRG
+2     | (fim)         | T_EOF
+
+=== ANALISE SINTATICA E SEMANTICA ===
+OK
+
+=== EXECUCAO ===
+Erro de execucao (linha 2): divisao por zero

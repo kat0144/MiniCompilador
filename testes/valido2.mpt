@@ -1,0 +1,10 @@
+# Exemplo 2: fatorial de 5
+inteiro n;
+inteiro fat;
+n = 5;
+fat = 1;
+enquanto (n > 0) {
+    fat = fat * n;
+    n = n - 1;
+}
+escreva(fat);

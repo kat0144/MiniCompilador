@@ -1,0 +1,61 @@
+﻿=== PRE-PROCESSAMENTO ===
+  1 | 
+  2 | inteiro n;
+  3 | inteiro fat;
+  4 | n = 5;
+  5 | fat = 1;
+  6 | enquanto (n > 0) {
+  7 | fat = fat * n;
+  8 | n = n - 1;
+  9 | }
+ 10 | escreva(fat);
+
+=== TOKENS ===
+Linha | Lexema        | Token
+------+---------------+-----------
+2     | inteiro       | T_INTEIRO
+2     | n             | T_ID
+2     | ;             | T_PVIRG
+3     | inteiro       | T_INTEIRO
+3     | fat           | T_ID
+3     | ;             | T_PVIRG
+4     | n             | T_ID
+4     | =             | T_ATRIB
+4     | 5             | T_NUM
+4     | ;             | T_PVIRG
+5     | fat           | T_ID
+5     | =             | T_ATRIB
+5     | 1             | T_NUM
+5     | ;             | T_PVIRG
+6     | enquanto      | T_ENQUANTO
+6     | (             | T_APAR
+6     | n             | T_ID
+6     | >             | T_MAIOR
+6     | 0             | T_NUM
+6     | )             | T_FPAR
+6     | {             | T_ACHAVE
+7     | fat           | T_ID
+7     | =             | T_ATRIB
+7     | fat           | T_ID
+7     | *             | T_MULT
+7     | n             | T_ID
+7     | ;             | T_PVIRG
+8     | n             | T_ID
+8     | =             | T_ATRIB
+8     | n             | T_ID
+8     | -             | T_MENOS
+8     | 1             | T_NUM
+8     | ;             | T_PVIRG
+9     | }             | T_FCHAVE
+10    | escreva       | T_ESCREVA
+10    | (             | T_APAR
+10    | fat           | T_ID
+10    | )             | T_FPAR
+10    | ;             | T_PVIRG
+10    | (fim)         | T_EOF
+
+=== ANALISE SINTATICA E SEMANTICA ===
+OK
+
+=== EXECUCAO ===
+120

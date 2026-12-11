@@ -1,0 +1,6 @@
+﻿=== PRE-PROCESSAMENTO ===
+  1 | inteiro x;
+  2 | inteiro variavel_com_nome_muito_grande_demais;
+
+=== TOKENS ===
+Erro lexico (linha 2): identificador com mais de 31 caracteres

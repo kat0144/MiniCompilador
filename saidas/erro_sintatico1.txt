@@ -1,0 +1,17 @@
+﻿=== PRE-PROCESSAMENTO ===
+  1 | inteiro x;
+  2 | x = ;
+
+=== TOKENS ===
+Linha | Lexema        | Token
+------+---------------+-----------
+1     | inteiro       | T_INTEIRO
+1     | x             | T_ID
+1     | ;             | T_PVIRG
+2     | x             | T_ID
+2     | =             | T_ATRIB
+2     | ;             | T_PVIRG
+2     | (fim)         | T_EOF
+
+=== ANALISE SINTATICA E SEMANTICA ===
+Erro sintatico (linha 2): esperado expressao, encontrado ';'
