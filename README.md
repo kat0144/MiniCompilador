@@ -2,7 +2,7 @@
 
 Interpretador da linguagem MiniPT, escrito em C, feito como trabalho final da disciplina de Compiladores (PUC Goiás).
 
-Integrantes: Isadora Rocha Costa e Khatlleen.
+Integrantes: Isadora Rocha Costa e Khatlleen Hayssa.
 
 ## Finalidade da linguagem
 
@@ -19,8 +19,6 @@ A linguagem tem um único tipo (inteiro) e cinco comandos:
 | Repetição | `enquanto (<condição>) { <comandos> }` | `enquanto (x > 0) { x = x - 1; }` |
 
 As expressões usam `+ - * /` com a precedência usual e parênteses; a divisão é inteira. As condições comparam duas expressões com `>`, `<` ou `==`. Comentários começam com `#` e vão até o fim da linha. Toda variável precisa ser declarada antes do uso, e o escopo é global.
-
-A especificação completa está em `docs/Especificacao_da_linguagem_MiniPT.pdf`.
 
 ## Como compilar e rodar
 
